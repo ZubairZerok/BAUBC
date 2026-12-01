@@ -1,0 +1,2 @@
+/* ESTIMATED timings (no voice-over yet) — made by audio/estimate_timing.py. audio/swap_voice.py replaces them with measured ones. */
+const VO_TIMING = { file: "voice.mp3", estimated: true, duration: 97.580, lines: [[0.4, 4.56], [5.05, 9.98], [10.47, 19.73], [20.22, 24.04], [24.53, 30.9], [31.39, 40.05], [40.54, 42.32], [42.81, 51.56], [52.05, 57.83], [58.32, 64.01], [64.5, 68.4], [68.89, 76.54], [77.03, 80.17], [80.66, 86.35], [86.84, 92.27], [92.76, 97.09]] };

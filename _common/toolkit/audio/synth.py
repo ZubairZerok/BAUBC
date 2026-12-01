@@ -175,6 +175,14 @@ def _make(name, p, d, soft):
         dd = d or 4; t = tt(dd); y = bp(noise(dd), 300, 2500) * (.55 + .45 * np.sin(2 * np.pi * .8 * t) ** 2)
         for i in range(int(dd * 4)): f = 500 + rng.random() * 700; k = np.sin(sweep(f, f * 1.3, .3, 1)) * env(.3, .03, .1, 2) * .15; o = int(rng.random() * (dd - .4) * SR); y[o:o + len(k)] += k
         return reverb(y * np.minimum(1, t / .5) * np.minimum(1, (dd - t) / .8) * .35, .4)
+    if name == 'carpass':   # a car speeding past: engine buzz with a doppler drop + tyre hiss
+        dd = 1.4; t = tt(dd); f = (110 + 25 * (p % 2)) * np.where(t < .55, 1.25, .78) ; f = np.convolve(f, np.ones(2000) / 2000, 'same')
+        y = (np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * .25 + np.sin(4 * np.pi * np.cumsum(f) / SR) * .3) * np.exp(-((t - .55) / .35) ** 2)
+        y = lp(y, 1800) + bp(noise(dd), 800, 4000) * np.exp(-((t - .55) / .3) ** 2) * .25; return y * .8
+    if name == 'siren':     # two-tone police siren (short)
+        dd = d or 1.2; t = tt(dd); f = np.where((t * 2.5 + .5 * (p % 2)) % 1 < .5, 960, 770); f = np.convolve(f, np.ones(600) / 600, 'same')
+        y = np.sin(2 * np.pi * np.cumsum(f) / SR) * .5 + np.sin(4 * np.pi * np.cumsum(f) / SR) * .15
+        return reverb(y * np.minimum(1, t / .05) * np.minimum(1, (dd - t) / .2), .35) * .6
     if name == 'paper':     # a newspaper slapped down: soft thump + papery rustle
         dd = .28; t = tt(dd); y = lp(noise(dd), 400) * env(dd, .002, .05, 14) * .9 + bp(noise(dd), 1800 + 400 * (p % 3), 7000) * env(dd, .003, .06, 9) * .5
         return y * .8

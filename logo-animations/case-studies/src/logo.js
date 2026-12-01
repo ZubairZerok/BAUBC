@@ -8,9 +8,11 @@
  * v1 (typographic Λ, flat) is kept in logo-v1.js for EP01. */
 function buildCaseStudiesLogo(parent, o = {}) {
   const SW = o.stageW || 1080, SH = o.stageH || 1920, W = o.width || 900, CY = o.cy ?? 860;
-  const CREAM = o.theme === 'orange' ? '#ffffff' : '#efe9dc', LIME = '#c6ff1f', DUR = 7.2;
+  const CREAM = (o.theme === 'orange' || o.theme === 'neon') ? '#ffffff' : '#efe9dc', LIME = '#c6ff1f', DUR = 7.2;
   /* theme: 'green' (default dark green) or 'orange' (deep-orange background, warm light & smoke) */
-  const TH = o.theme === 'orange'
+  const TH = o.theme === 'neon'
+    ? { glow: 'text-shadow:0 0 3px #fff,0 0 14px rgba(255,255,255,.8),0 0 34px rgba(255,79,163,.7);', glowSvg: 'filter:drop-shadow(0 0 10px #fff) drop-shadow(0 0 26px rgba(255,79,163,.9));', bg: ['#5a1a8a', '#2a0a4a', '#0a0218'], ray: '255,120,200', sm: ['b48ad8', 'd8a8f0', '8a5ab8'], sl: ['ffb8e0', '8ff3ff'], ember: ['#ff9fd0', '#8ff3ff'], vig: 'rgba(10,0,30,.6)' }
+    : o.theme === 'orange'
     ? { glow: 'text-shadow:0 0 3px #fff,0 0 14px rgba(255,255,255,.8),0 0 34px rgba(255,200,130,.6);', glowSvg: 'filter:drop-shadow(0 0 10px #fff) drop-shadow(0 0 26px rgba(255,230,170,.9));', bg: ['#e2501a', '#8a2206', '#240602'], ray: '255,226,160', sm: ['f4c49a', 'ffd9b5', 'e3a275'], sl: ['fff1c4', 'ffe08a'], ember: ['#fff1c4', '#ffd25a'], vig: 'rgba(60,10,0,.55)' }
     : { bg: ['#16210d', '#0a0f06', '#030402'], ray: '198,255,31', sm: ['8f9c86', 'a7b39b', '7d8a76'], sl: ['c6ff1f', 'd9ff6a'], ember: ['#c6ff1f', '#efe9dc'], vig: 'rgba(0,0,0,.6)' };
   const R = i => { const x = Math.sin(i * 91.7 + 17.3) * 43758.5453; return x - Math.floor(x); };

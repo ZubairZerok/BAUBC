@@ -9,6 +9,7 @@ One sharp business insight per reel, told in ~90 seconds: **hook → the puzzle 
 | [01](ep01-cart-abandonment/) | কার্টুর গল্প — ৭০% কার্ট কেন পড়ে থাকে? | e-commerce cart abandonment, surprise delivery fees, reviews | ✅ delivered (2D story cut + ElevenLabs VO; first neon cut archived) |
 | [02](ep02-onion-paradox/) | পেঁয়াজের ধাঁধা — বাড়তি ফলিয়েও কেন দাম আকাশছোঁয়া? | onion surplus vs. rot, imports, syndicates, middlemen | ✅ delivered (3D + ElevenLabs VO) |
 | [03](ep03/) | পুরান চাল ভাতে বাড়ে? — নবান্নের আসল হিসাব | the proverb as mill marketing: 833× mill cost, bran polishing, 3–4-month storage, aroma & stickiness of new rice | ✅ delivered v2 (Kurzgesagt-style 2D + swappable VO; v1 "নবান্নের হিসাব" in `ep03/archive-v1-maya/`) |
+| [04](ep04-gta-vi/) | জিটিএ সিক্স — একদিনে ৩৭৯ কোটি ডলার | GTA VI's $3.79B day one (1.5× Padma Bridge), 13-year wait, hype as marketing, pricing power, the long game | 🟡 built, preview rendered; waiting for the voice-over |
 
 ## Series format
 
