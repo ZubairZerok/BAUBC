@@ -154,7 +154,7 @@ let A, B, C, D, E1, F1, G1;
   tl.to(kid, { opacity: 0, duration: .35 }, mid - .2).to(teen, { opacity: 1, duration: .35 }, mid - .2).to(teen, { opacity: 0, duration: .35 }, Y1 - .15).to(man, { opacity: 1, duration: .35 }, Y1 - .15)
     .to(crt, { opacity: 0, duration: .3 }, Y1 - .15).to(flat, { opacity: 1, duration: .3 }, Y1 - .15);
   sfx(Y1, 'shine');
-  const cls = chipN(c, 'ক্লাস সেভেন', { left: 90, top: 870 }, P.cyan, 34); popK(cls, W(4, 'ক্লাস') - .1); out(cls, mid - .1);
+  const cls = chipN(c, 'ক্লাস সেভেন', { left: 90, top: 870 }, P.cyan, 34); popK(cls, W(4, 'ক্লাস') - .1); out(cls, Math.max(mid - .1, W(4, 'ক্লাস') + .7));
   const job = chipN(c, 'আজ চাকরিজীবী', { left: 70, top: 760 }, P.gold, 34); popK(job, W(4, 'চাকরি') + .05); out(job, S(5) - .1);
   // line 6 — 13 years, two delays, share price falls
   const T5 = S(5) - .15, P1 = W(5, 'পিছিয়েছে') - .1, P2 = W(5, 'দুবার') + .2, SP = W(5, 'শেয়ারের') - .1;
